@@ -10,6 +10,7 @@ function actionLabel(p) {
 }
 
 const PROJECT_IMAGES = {
+  'Ysaÿe: Poème élégiaque, Op. 12': 'https://i.scdn.co/image/ab67616d0000b273b649e04047ff0f44aa38a9f3',
   'Bach: The Six Cello Suites':'https://kingeshop.jp/img/goods/L/f76dfdc2e4124ab3b4a8850a74fe7103.jpg',
   'WDR Sinfonieorchester Köln':'images/wdr.jpg',
   'Eduard Resatsch: Reflections of Hope':'https://i.ytimg.com/vi/dKFCxojhEA4/hqdefault.jpg',
