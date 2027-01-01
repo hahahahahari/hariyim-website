@@ -49,6 +49,7 @@ const PROJECT_IMAGES = {
   'Galakonzert aus Salzburg — Musik der Romantik':'images/galakonzert_salzburg.jpg',
   'Salzburg Wind Philharmonic: Happy Birthday, Johann Strauss!':'images/salzburg_wind.jpg',
   'Bruckner: Symphony No. 9':'https://cdn-p.smehost.net/sites/374be6422f2b494ab9128079a4bd7dfd/logos/bruckner09_digital.jpg',
+  'Berliner Philharmoniker New Year’s Eve Concert 2026':'https://cineamo-tmdb.b-cdn.net/t/p/w780/tfYidkyEKTIiVsvQIEnL4CZyOCv.jpg?width=2048',
   'Berliner Philharmoniker New Year’s Eve Concert 2025':'images/berliner_nye_2025.jpg',
   'Berliner Philharmoniker New Year’s Eve Concert 2024':'images/berliner_nye_2024.jpg',
   'Salzburger Festspiele: Christian Thielemann / Wiener Philharmoniker / Wiener Singverein':'images/brahms_requiem.jpg',
