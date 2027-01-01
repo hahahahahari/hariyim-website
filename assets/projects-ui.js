@@ -11,6 +11,7 @@ function actionLabel(p) {
 
 const PROJECT_IMAGES = {
   'Avi Avital — 37th Eagon Concert': 'https://i.ytimg.com/vi/o_X0-AGuuJ4/hq3.jpg',
+  'Schumann: Davidsbündlertänze, Op. 6': 'https://i.ytimg.com/vi/GuusQYtMg6I/hq2.jpg',
   'Ysaÿe: Poème élégiaque, Op. 12': 'https://i.scdn.co/image/ab67616d0000b273b649e04047ff0f44aa38a9f3',
   'Bach: The Six Cello Suites':'https://kingeshop.jp/img/goods/L/f76dfdc2e4124ab3b4a8850a74fe7103.jpg',
   'WDR Sinfonieorchester Köln':'images/wdr.jpg',
@@ -68,6 +69,7 @@ function renderFeatured() {
     'Bach: The Six Cello Suites',
     'WDR Sinfonieorchester Köln',
     'Avi Avital — 37th Eagon Concert',
+    'Schumann: Davidsbündlertänze, Op. 6',
     'Eduard Resatsch: Reflections of Hope',
     'Tableaux en miroirs',
     'Mozart: Horn Concerto No. 4, K. 495',
