@@ -52,6 +52,8 @@ const PROJECT_IMAGES = {
   'Berliner Philharmoniker New Year’s Eve Concert 2026':'https://cineamo-tmdb.b-cdn.net/t/p/w780/tfYidkyEKTIiVsvQIEnL4CZyOCv.jpg?width=2048',
   'Berliner Philharmoniker New Year’s Eve Concert 2025':'images/berliner_nye_2025.jpg',
   'Berliner Philharmoniker New Year’s Eve Concert 2024':'images/berliner_nye_2024.jpg',
+  'Bayreuther Festspiele — Rienzi':'https://www.zdf.de/assets/bayreuther-festspiele-rienzi-100~1920x1080?cb=1785748887872',
+  'Bayreuther Festspiele — Die Meistersinger von Nürnberg':'https://storage.ghost.io/c/38/f5/38f5739d-f8a2-4e7b-96ed-d56cfbedb61b/content/images/2025/08/Mei_140725_614_--EnricoNawrath_press.JPG',
   'Salzburger Festspiele: Christian Thielemann / Wiener Philharmoniker / Wiener Singverein':'images/brahms_requiem.jpg',
   'Evgeny Kissin: Bach, Mozart, Chopin, Rachmaninoff':'images/kissin_bach.png',
   'Nurejew':'images/nurejew.webp',
